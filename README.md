@@ -1,4 +1,4 @@
-# Git + GitHub Desktop course as a part of reproducibility workshop 2025
+# Git + GitHub Desktop course (as a part of reproducibility workshop 2025)
 
 This repository will be used as a collaborative project with all the members.
 We will learn how to manage commit, push, pull, fetch and resolv the conflicts here.

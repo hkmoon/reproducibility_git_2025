@@ -22,7 +22,7 @@ To clone this repository in your Github Desktop, click the `Add` button, select 
 * Name: email
 
 
-## Exibition
+## Exibition of Dresden ASCII art
 
 ```ascii
 ::include{file=arts.md}

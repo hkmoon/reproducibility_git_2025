@@ -32,5 +32,32 @@ anais bailles
 ### Theresia's test change
 
 ```ascii
-::include{file=arts.md}
+========================================
+   🚀 Collaborative ASCII Art Project 🚀
+========================================
+
+             .      *        .
+       *        *       .        *
+   .       🌙          *      .
+        *        *       *     .
+   .          *        .       *
+
+----------------------------------------
+ Team Sections (Add your artwork below)
+----------------------------------------
+
+[1] Stars & Space
+::include{file=stars.md}
+
+[2] Rocket / Spaceship
+::include{file=rocket.md}
+
+[3] Astronauts
+::include{file=astronauts.md}
+
+[4] Aliens & Fun
+::include{file=aliens.md}
+
+[5] Extra
+::include{file=extra.md}
 ```

@@ -17,7 +17,13 @@ To clone this repository in your Github Desktop, click the `Add` button, select 
 
 ***
 
-# Members
+# Artists
 
 * Name: email
 
+
+## Exibition
+
+```ascii
+::include{file=arts.md}
+```

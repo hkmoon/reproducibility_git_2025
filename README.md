@@ -9,6 +9,10 @@ To clone this repository in your Github Desktop, click the `Add` button, select 
 
 ## Edit this REAMDE
 
+JUST ADDING SOME MORE WORDS TO MAKE MY FIRST COMMIT.
+
+
+
 * `Pull` to make sure that the snapshot is latest
 * Add your name in the artists section
 * `Save` the file

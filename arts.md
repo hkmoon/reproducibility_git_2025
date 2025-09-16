@@ -22,6 +22,21 @@
 [2] Rocket / Spaceship
     (Add rocket 🚀, spaceship drawings)
 
+           |
+          / \
+         / _ \
+        |.o '.|
+        |'._.'|
+        |     |
+       /|  |  |\
+      /_|  |  |_\
+         (     )
+          `-.-´
+          /   \
+         (     )
+          `---´
+        🚀 ROCKET
+
 [3] Astronauts
     (Add astronauts 👩‍🚀👨‍🚀 drawings)
 

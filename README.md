@@ -24,7 +24,7 @@ JUST ADDING SOME MORE WORDS TO MAKE MY FIRST COMMIT.
 # Artists
 
 * Name: email
-
+* Anais bailles
 
 ## Exibition of Dresden ASCII art
 

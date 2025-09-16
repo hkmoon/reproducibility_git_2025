@@ -1,1 +1,0 @@
-print('Git workshop is happening now:)')

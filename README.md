@@ -23,7 +23,7 @@ JUST ADDING SOME MORE WORDS TO MAKE MY FIRST COMMIT.
 
 # Artists
 
-* Name: mallick@git-justkidding.de
+* Name: email
 
 
 ## Exibition of Dresden ASCII art

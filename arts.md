@@ -15,9 +15,9 @@
 [1] Stars & Space
     (Draw star ⭐, planet 🪐, satelite 🛰️ etc.)
 
-     /\
-    <  >
-     \/
+    \ /\ /
+     <  >
+     / \/ \
 
 [2] Rocket / Spaceship
     (Add rocket 🚀, spaceship drawings)

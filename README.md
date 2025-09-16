@@ -9,7 +9,7 @@ To clone this repository in your Github Desktop, click the `Add` button, select 
 
 ## Edit this REAMDE
 
-JUST ADDING SOME MORE WORDS TO MAKE MY FIRST COMMIT.
+JUST ADDING SOME MORE WORDS TO MAKE MY FIRST COMMIT.   
 
 
 
@@ -23,7 +23,7 @@ JUST ADDING SOME MORE WORDS TO MAKE MY FIRST COMMIT.
 
 # Artists
 
-* Name: email
+* Name: mallick@git-justkidding.de
 
 
 ## Exibition of Dresden ASCII art
